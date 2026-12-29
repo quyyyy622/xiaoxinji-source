@@ -24,6 +24,7 @@ function versionJsonPlugin() {
 }
 
 export default defineConfig({
+  base: '/xiaoxinji-source/',
   define: {
     __BUILD_TIME__: JSON.stringify(new Date().toISOString()),
   },
