@@ -54,7 +54,7 @@ export default defineConfig({
         skipWaiting: false,
         clientsClaim: true,   // After activation, new SW immediately controls all open pages
         // Import custom SW script for notification handling
-        importScripts: ['/sw-custom.js'],
+        importScripts: ['/xiaoxinji-source/sw-custom.js'],
       },
       manifest: {
         name: '小心机',
@@ -64,10 +64,10 @@ export default defineConfig({
         background_color: '#F5F5F7',
         display: 'standalone',
         display_override: ['standalone', 'minimal-ui'],
-        id: '/',
+        id: '/xiaoxinji-source/',
         orientation: 'portrait',
-        start_url: '/',
-        scope: '/',
+        start_url: '/xiaoxinji-source/',
+        scope: '/xiaoxinji-source/',
         icons: [
           // PNG 192x192: all browsers + iOS apple-touch-icon
           {
